@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+references/local.md
+**/local.md

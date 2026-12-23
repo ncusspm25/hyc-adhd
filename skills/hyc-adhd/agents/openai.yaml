@@ -1,0 +1,7 @@
+interface:
+  display_name: "HYC ADHD"
+  short_description: "ADHD 友善回覆＋視覺教學（i-have-adhd × eli5）"
+  default_prompt: "Use $hyc-adhd to answer action-first, or give it a topic to build a visual explainer."
+
+policy:
+  allow_implicit_invocation: false
